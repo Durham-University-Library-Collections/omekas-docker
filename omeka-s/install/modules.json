@@ -19,7 +19,7 @@
   {
     "name": "SearchSolr",
     "version": "3.5.76",
-    "url": "https://github.com/Daniel-KM/Omeka-S-module-SearchSolr/releases/tag/3.5.76",
+    "url": "https://github.com/Daniel-KM/Omeka-S-module-SearchSolr/releases/download/3.5.76/SearchSolr-3.5.76.zip",
     "notes": "Not on official module list so safest to use zip file link."
   },
   {
