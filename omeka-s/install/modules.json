@@ -18,9 +18,9 @@
   },
   {
     "name": "SearchSolr",
-    "version": "37d102ae3f850853a72efcaeaf3c107ee7c4a592",
-    "url": "gh:Daniel-KM/Omeka-S-module-SearchSolr#{version}",
-    "notes": "3.5.76 - have to use commit hash as not on official module list"
+    "version": "3.5.76",
+    "url": "https://github.com/Daniel-KM/Omeka-S-module-SearchSolr/releases/tag/3.5.76",
+    "notes": "Not on official module list so safest to use zip file link."
   },
   {
     "name": "Access",
@@ -29,8 +29,9 @@
   },
   {
     "name": "Analytics",
-    "version": "3.4.16",
-    "url": null
+    "version": "3.4.17",
+    "url": "https://github.com/Daniel-KM/Omeka-S-module-Analytics/releases/download/3.4.17/Analytics-3.4.17.zip",
+    "notes": "Not on official module list so safest to use zip file link."
   },
   {
     "name": "ArchiveRepertory",
@@ -45,7 +46,8 @@
   {
     "name": "BulkExport",
     "version": "3.4.44",
-    "url": "https://github.com/Daniel-KM/Omeka-S-module-BulkExport/releases/download/3.4.44/BulkExport-3.4.44.zip"
+    "url": "https://github.com/Daniel-KM/Omeka-S-module-BulkExport/releases/download/3.4.44/BulkExport-3.4.44.zip",
+    "notes": "3.4.44 not yet on official list, so using zip file link."
   },
   {
     "name": "CreateMissingThumbnails",
