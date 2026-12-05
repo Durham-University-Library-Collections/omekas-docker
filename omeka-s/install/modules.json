@@ -45,9 +45,8 @@
   },
   {
     "name": "BulkExport",
-    "version": "3.4.44",
-    "url": "https://github.com/Daniel-KM/Omeka-S-module-BulkExport/releases/download/3.4.44/BulkExport-3.4.44.zip",
-    "notes": "3.4.44 not yet on official list, so using zip file link."
+    "version": "b69b7a74dbb65d0050986b266a923fbce70d07b8",
+    "url": "gh:Daniel-KM/Omeka-S-module-BulkExport#{version}"
   },
   {
     "name": "CreateMissingThumbnails",
